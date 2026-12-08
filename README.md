@@ -39,24 +39,35 @@ Page 1
 HTML
 
 <div class="container--0-">
+  
   <div class="text-0-1-0">Drestein2k26</div>
+  
   <svg
+  
     width="205"
     height="80"
     viewBox="0 0 205 80"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
+>
+>
     <path d="M0 0H205V80H0V0Z" fill="#54D2FC"></path>
+    
+  
   </svg>
+  
   <div class="text-0-1-2">Register<br /></div>
+  
   <svg
+  
     width="265"
     height="343"
     viewBox="0 0 265 343"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
+>
     <ellipse
       cx="132.5"
       cy="171.5"
@@ -64,19 +75,29 @@ HTML
       ry="171.5"
       fill="#8A7676"
     ></ellipse>
+
+    
   </svg>
+
+  
   <div class="text-0-1-4">
+    
     IT DEPARTMENT<br />CSE DEPARTMENT<br />AIDS DEPARTMENT<br />AIML
     DEPARTMENT<br />ECE DEPARTMENT<br />EEE DEPARTMENT<br />MECH DEPARTMENT<br />
     PRESENTS
   </div>
+  
 </div>
+
 
 CSS
 
+
 .container--0- {
+
   position: absolute;
   left: 0px;
+  
   top: 0px;
   width: 375px;
   height: 812px;
